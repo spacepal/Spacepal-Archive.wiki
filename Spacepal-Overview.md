@@ -20,7 +20,7 @@ Spacepal is a web-version of Konquest strategy game. The goal of the game is to 
 
 ## What can I do?
 - You can send some count of ships to attack another planet.
-For this click on your planet, then click on the target planet, input the count of ships. The power of ships is determinated by planet-sender.
+For this click on your planet, then click on the target planet, input the count of ships. The power of ships is determinated by planet-sender. You can't take back sent ships
 - You can create two types of autotasks (they automatically creates tasks after turn).
 For this in task creation dialog check switch `hold` for autotask that holds given number of ships on planet
 or `dispatch` for autotask that sends a given number of ships from planet.
