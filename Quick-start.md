@@ -1,0 +1,5 @@
+- At the start of the game you have only one planet — your capital (click key **Home** for quick goto).
+- Besides it on the map are located neutral planets (peaceful) and planets of your opponents.
+- You can attack another planet and captures it. The power of attack per ship depends on kill percentage (**kill**) of planet-sender.
+- Every turn count of ships on the planet is increased by production value (**prod**).
+- If you defeat another players — you win.
